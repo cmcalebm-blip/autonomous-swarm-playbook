@@ -1,38 +1,42 @@
-# Caleb Mentzer — Applied AI, Built and Measured
+# Caleb Mentzer · Applied AI evaluation
 
-I build AI systems that do real work on ordinary hardware and a tightly capped compute budget — and I measure them honestly enough to know when they have not worked yet.
+[Read the illustrated case study](https://cmcalebm-blip.github.io/autonomous-swarm-playbook/) · [Five reported counts](docs/results.csv) · [Check the arithmetic](verify.py)
 
-This page shows what the work does. Implementation details are private. Last updated December 11, 2026.
+**Should an AI revise its answer or start over?** I compared both methods on the same 32 cases. Each passed 26. Four outcomes differed, so a tie on the scoreboard hid a real question about which method to use. I found insufficient evidence to switch.
 
-## What it does
+**My role.** I direct a system that assigns tasks to AI agents and checks their work against preset rules. I set the goals, chose the acceptance criteria and reviewed the results. I rely on AI agents to write the code. I can’t code unaided. The checker in this repository was also written by AI.
 
-- **Runs unattended.** A personal AI system keeps working between conversations: checking, testing, documenting, and surfacing only decisions that need a human.
-- **Grades its own output.** Every claim of improvement has to pass frozen tests it cannot see in advance. Pretty reports do not count.
-- **Evaluates models head-to-head.** Small local models are tested on identical tasks for coding, reasoning, tool use, and speed before anything is swapped.
-- **Turns research into tests.** Papers and posts become ranked, cheap experiments — adopted only when they measurably help.
-- **Does business operations.** The same system produces customer follow-up kits, trackers, checklists, and admin work for a real local business, with a human always at the front.
-- **Talks.** Turn-based voice conversation, an on-screen presence, and dashboards that show real progress instead of activity theater. Real-time voice is not claimed yet.
+## What the counts show
 
-## The honest scoreboard
+Repair means revising a previous attempt. Retry means starting fresh. The project log reports 32 paired cases, 26 passes for each method and two wins exclusive to each. The table below is derived from those five counts.
 
-| Measure | Result |
-|---|---|
-| Verified intelligence improvements ("laps") | **0** — a 20-unit frozen A/B test finalized December 11 with no lap claim; nothing counts until it passes its preset bar |
-| Output checker, known-bad answers rejected | 27 / 27 |
-| Output checker, known-good answers accepted | 10 / 10 |
-| Best small local model, frozen 32-task test | 17 / 32 (replaced a 12 / 32 incumbent on evidence) |
-| Older home computers | A third machine completed one verified job December 11; it is not counted as an unattended worker yet |
-| Revenue from the AI business | **$0 so far** — first paid pilot is the current goal |
-| Compute | Consumer laptop GPU, older home hardware, free tiers, and tightly capped paid AI access |
+| Cases | Retry passed | Retry failed | Total |
+| :--- | ---: | ---: | ---: |
+| Repair passed | 24 | 2 | 26 |
+| Repair failed | 2 | 4 | 6 |
+| **Total** | **26** | **6** | **32** |
 
-Zero is the point. Most AI demos cannot tell you whether they got smarter. This one can, and it refuses to round up.
+Both methods passed 26 − 2 = 24 of the same cases. That leaves 32 − 24 − 2 − 2 = 4 where both failed. Each method scored 81.25%. A tie in this sample does not establish equal performance on future tasks.
 
-## Why this matters
+**The tempting mistake.** Counting any case where either method passed gives 28/32. To get that score by choosing one method per case, I would have to pick the right method on all four disagreements. The experiment supplied no such selection rule. The best observed score here remains 26/32.
 
-Enterprises do not have a model problem. They have a trust problem: agents that sound confident, spend money, and cannot prove they improved anything. My work is the discipline layer — evidence before claims, hard spending caps, human approval for anything outward-facing, and negative results kept instead of buried.
+## Check it in a minute
 
-I directed all of it. I do not claim to have hand-written the code; I set the goals, the standards, and the kill rules, and I can explain every result on this page.
+Read [the CSV](docs/results.csv) and subtract each exclusive count from its method’s passes. Both estimates of shared successes must match. With Python 3.8 or newer, run `python3 verify.py` from a local copy of this repository. No packages, accounts or network access are needed.
 
-## Contact
+```text
+Both 24 | Repair only 2 | Retry only 2 | Neither 4
+Repair 26/32 | Retry 26/32 | Net wins +0
+Different outcomes 4/32 | Hindsight ceiling 28/32
+Arithmetic only. The original evaluation is private.
+```
 
-GitHub: https://github.com/cmcalebm-blip
+As a negative control, change only the repair-only count from 2 to 3 in a disposable copy. The checker should reject the inconsistent overlap.
+
+**Evidence boundary.** These are project-reported aggregates. The checker verifies internal consistency. The tasks, outputs, scoring implementation and original run remain private. The public files cannot establish the quality of that scoring or independently reproduce the experiment. Verified intelligence improvements as of December 11, 2026 — **0**.
+
+## What I would test next
+
+Before seeing outcomes, lock a rule for choosing repair or retry using only information available after the first attempt. Compare it with a fixed method on fresh cases under the same budget. Record failures, time and token use. Keep the existing approach if the rule fails to improve results reliably.
+
+Personal project · Local hardware, free tiers and tightly capped paid AI access · [GitHub profile](https://github.com/cmcalebm-blip)
