@@ -35,6 +35,8 @@ As a negative control, change only the repair-only count from 2 to 3 in a dispos
 
 **Evidence boundary.** These are project-reported aggregates. The checker verifies internal consistency. The tasks, outputs, scoring implementation and original run remain private. The public files cannot establish the quality of that scoring or independently reproduce the experiment. Verified intelligence improvements as of December 11, 2026 — **0**.
 
+**A synthetic example you can run.** [example/check_example.py](example/check_example.py) shows the grading idea on invented data: rules fixed in advance, one output that guesses a missing price and is rejected with reasons, one that flags it and passes. It demonstrates the method, not the private experiment.
+
 ## What I would test next
 
 Before seeing outcomes, lock a rule for choosing repair or retry using only information available after the first attempt. Compare it with a fixed method on fresh cases under the same budget. Record failures, time and token use. Keep the existing approach if the rule fails to improve results reliably.
