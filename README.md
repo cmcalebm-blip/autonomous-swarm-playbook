@@ -1,8 +1,8 @@
 # Caleb Mentzer — Applied AI, Built and Measured
 
-I build AI systems that do real work on ordinary hardware and a $0 compute budget — and I measure them honestly enough to know when they have not worked yet.
+I build AI systems that do real work on ordinary hardware and a tightly capped compute budget — and I measure them honestly enough to know when they have not worked yet.
 
-This page shows what the work does. Implementation details are private.
+This page shows what the work does. Implementation details are private. Last updated December 11, 2026.
 
 ## What it does
 
@@ -11,18 +11,19 @@ This page shows what the work does. Implementation details are private.
 - **Evaluates models head-to-head.** Small local models are tested on identical tasks for coding, reasoning, tool use, and speed before anything is swapped.
 - **Turns research into tests.** Papers and posts become ranked, cheap experiments — adopted only when they measurably help.
 - **Does business operations.** The same system produces customer follow-up kits, trackers, checklists, and admin work for a real local business, with a human always at the front.
-- **Talks.** Voice conversation, a living on-screen presence, and live dashboards that show real progress instead of activity theater.
+- **Talks.** Turn-based voice conversation, an on-screen presence, and dashboards that show real progress instead of activity theater. Real-time voice is not claimed yet.
 
 ## The honest scoreboard
 
 | Measure | Result |
 |---|---|
-| Verified intelligence improvements ("laps") | **0** — tests are frozen and running; nothing counts until it passes |
+| Verified intelligence improvements ("laps") | **0** — a 20-unit frozen A/B test finalized December 11 with no lap claim; nothing counts until it passes its preset bar |
 | Output checker, known-bad answers rejected | 27 / 27 |
 | Output checker, known-good answers accepted | 10 / 10 |
 | Best small local model, frozen 32-task test | 17 / 32 (replaced a 12 / 32 incumbent on evidence) |
+| Older home computers | A third machine completed one verified job December 11; it is not counted as an unattended worker yet |
 | Revenue from the AI business | **$0 so far** — first paid pilot is the current goal |
-| Compute budget | $0 — consumer laptop GPU, older home hardware, free tiers |
+| Compute | Consumer laptop GPU, older home hardware, free tiers, and tightly capped paid AI access |
 
 Zero is the point. Most AI demos cannot tell you whether they got smarter. This one can, and it refuses to round up.
 
