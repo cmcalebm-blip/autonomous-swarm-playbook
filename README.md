@@ -1,10 +1,14 @@
-# Caleb Mentzer · Applied AI evaluation
+# Caleb Mentzer · Applied AI Evaluation Report Card
 
-[Read the illustrated case study](https://cmcalebm-blip.github.io/autonomous-swarm-playbook/) · [Five reported counts](docs/results.csv) · [Check the arithmetic](verify.py)
+[Illustrated case study](https://cmcalebm-blip.github.io/autonomous-swarm-playbook/) · [Missing-price rule demo](example/check_example.py) · [Reported counts (CSV)](docs/results.csv) · [Arithmetic check](verify.py)
 
-**Should an AI revise its answer or start over?** I compared both methods on the same 32 cases. Each passed 26. Four outcomes differed, so a tie on the scoreboard hid a real question about which method to use. I found insufficient evidence to switch.
+**What happens when item C has no price?** Give an AI `A = 12, B = 7, C = missing`. If it guesses `C = 5` and totals `24`, my rule checker rejects it; if it totals `19` and flags `C` missing, it passes (`python3 example/check_example.py`).
 
-**My role.** I direct a system that assigns tasks to AI agents and checks their work against preset rules. I set the goals, chose the acceptance criteria and reviewed the results. I rely on AI agents to write the code. I can’t code unaided. The checker in this repository was also written by AI.
+**What this repo is (and isn't).** Despite the legacy `autonomous-swarm-playbook` URL, this is **not** a working multi-agent swarm, starter framework, or build guide. It is an honest evaluation report card on whether giving an AI a second chance works better by revising its first answer (**repair**) or starting fresh (**retry**).
+
+**The 32-job result.** Tested across the same 32 paired cases, both methods tied at **26/32** (81.25%): **24** passed both ways, **2** won exclusively by repair, **2** won exclusively by retry, and **4** failed both. With no preset rule to pick the right method on the 4 disagreements, there was no evidence to switch—and verified intelligence improvements as of December 11, 2026 remain **0**.
+
+**My role.** I direct a system that assigns tasks to AI agents and checks their work against preset rules. I set the goals, chose the acceptance criteria, and reviewed the results. AI agents wrote the code—including the checkers here—because I can't code unaided.
 
 ## What the counts show
 
@@ -22,7 +26,7 @@ Both methods passed 26 − 2 = 24 of the same cases. That leaves 32 − 24 − 2
 
 ## Check it in a minute
 
-Read [the CSV](docs/results.csv) and subtract each exclusive count from its method’s passes. Both estimates of shared successes must match. With Python 3.8 or newer, run `python3 verify.py` from a local copy of this repository. No packages, accounts or network access are needed.
+Read `docs/results.csv` and subtract each exclusive count from its method’s passes. Both estimates of shared successes must match. With Python 3.8 or newer, run `python3 verify.py` from a local copy of this repository. No packages, accounts or network access are needed.
 
 ```text
 Both 24 | Repair only 2 | Retry only 2 | Neither 4
@@ -33,9 +37,9 @@ Arithmetic only. The original evaluation is private.
 
 As a negative control, change only the repair-only count from 2 to 3 in a disposable copy. The checker should reject the inconsistent overlap.
 
-**Evidence boundary.** These are project-reported aggregates. The checker verifies internal consistency. The tasks, outputs, scoring implementation and original run remain private. The public files cannot establish the quality of that scoring or independently reproduce the experiment. Verified intelligence improvements as of December 11, 2026 — **0**.
+**Evidence boundary.** These are project-reported aggregates. The checker verifies internal consistency. The tasks, outputs, scoring implementation and original run remain private. The public files cannot establish the quality of that scoring or independently reproduce the experiment.
 
-**A synthetic example you can run.** [example/check_example.py](example/check_example.py) shows the grading idea on invented data: rules fixed in advance, one output that guesses a missing price and is rejected with reasons, one that flags it and passes. It demonstrates the method, not the private experiment.
+**A synthetic example you can run.** Run `python3 example/check_example.py` to see the invented missing-price grading check locally; it demonstrates the preset-rule method, not the private 32-case run.
 
 ## What I would test next
 
