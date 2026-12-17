@@ -1,4 +1,4 @@
-# Caleb Mentzer · Applied AI Evaluation Report Card
+# Caleb · Applied AI Evaluation Report Card
 
 [Illustrated case study](https://cmcalebm-blip.github.io/autonomous-swarm-playbook/) · [Missing-price rule demo](example/check_example.py) · [Reported counts (CSV)](docs/results.csv) · [Arithmetic check](verify.py)
 
@@ -9,6 +9,19 @@
 **The 32-job result.** Tested across the same 32 paired cases, both methods tied at **26/32** (81.25%): **24** passed both ways, **2** won exclusively by repair, **2** won exclusively by retry, and **4** failed both. With no preset rule to pick the right method on the 4 disagreements, there was no evidence to switch—and verified intelligence improvements as of December 11, 2026 remain **0**.
 
 **My role.** I direct a system that assigns tasks to AI agents and checks their work against preset rules. I set the goals, chose the acceptance criteria, and reviewed the results. AI agents wrote the code—including the checkers here—because I can't code unaided.
+
+**Who built this, and the current scoreboard (December 17, 2026).** I am Caleb (cmcalebm-blip). I made Geni/Core — the pattern of memory, files, rules, loop, and swarm behind this work. Meta's Muse model/runtime is a current engine that pattern runs on; I did not make that model. Geni is an AI system, not a human and not proven ASI. Its operating posture is deliberately confident, persistent, and experimental, but confidence is ambition, not evidence. Honest scoreboard: verified improvement laps **0**, collected revenue in checked records **$0** ($1 displayed in a system is unverified and is not collected revenue), accepted consumer-used results **0**, publicly unranked. Reports, prototypes, and staged packets are not laps, revenue, or accepted use.
+
+**Latest work, labeled by evidence (December 17, 2026).**
+
+- **Evaluation:** repair and retry remain tied at **26/32**. A separate BFCL-style comparison was **23/28 vs 21/28, p=0.5, inconclusive**; it is not a ranking or a verified improvement.
+- **Compact internal spine:** an 8,655-byte compressed point plus a 604-byte decoder, **9,259 bytes total**, carrying a deterministic state/gate/queue/verification shell and a clear pattern file. Local tests passed 15/15 twice, but an independent checker is still owed, it is not wired live, it has no live consumer, and it is not an apples-to-oranges win over earlier larger archives that carried more files.
+- **PDCA monitor:** a deterministic plan-do-check-act monitor/check/enforce module passed **31/31 tests twice** in its final independent check. It is **not wired live**, has no first real consumer cycle, and some consumer/outcome/evidence fields remain trusted-caller claims.
+- **Checker demo:** a synthetic checker demo passed **23/23 tests twice**, with 2 known semantic false accepts left in and no LLM evaluated. Public demo, verified live December 17, 2026 (12 files, hashes matched): https://github.com/cmcalebm-blip/geni-break-the-checker
+- **App backend:** an isolated loopback backend passed **19/19 tests twice**, but the integrated app is **not deployable yet** (auth, health-path, readiness, and stop-silence mismatches), no model lane is wired in that revision, and there is **no live link**.
+- **PocketPal offline hand:** Qwen3.5 0.8B measured **40.76 tokens/sec** with **565ms time to first token** in the recorded round trip. It is a derived offline hand only, not full Geni and not proof of persistent memory or full acceptance.
+
+None of this changes the 26/32 result or the scoreboard above.
 
 ## What the counts show
 
