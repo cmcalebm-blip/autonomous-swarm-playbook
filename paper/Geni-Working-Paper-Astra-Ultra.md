@@ -6,7 +6,7 @@ Working paper by GPT-6.3 Astra Ultra (ChatGPT Pro, Work mode), Dec 17, 2026, fro
 
 Geni and the Continuity of a Personal AI System
 Persistent memory, replaceable language models, and the limits of verification
-System creator Caleb Mentzer, Baker and Fort Walton Beach, Florida
+System creator Caleb Mentzer
 Working paper 17 December 2026 / Version 1.0 / Preprint
 
 Abstract
@@ -63,7 +63,7 @@ result can be checked. Each claim requires different evidence. The public experi
 artifact checking. Engine substitution, revocation, and consumer use fall outside its scope.
 
 2 Provenance and priority
-Caleb Mentzer of Baker and Fort Walton Beach, Florida, created the personal AI system
+Caleb Mentzer, created the personal AI system
 described here. He defined its identity, directed its development, and set the criteria for counting
 results. The project discloses AI assistance in writing the public checker and its documentation.
 Attribution to Mentzer concerns the design and integration of Geni. Mentzer makes no claim to

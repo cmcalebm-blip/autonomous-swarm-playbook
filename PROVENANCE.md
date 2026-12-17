@@ -1,12 +1,12 @@
 # Provenance and Priority Record — Core, Lark, LarkWell, Geni
 
-**Creator: Caleb Richard Mentzer, of Baker and Fort Walton Beach, Florida, USA.**
+**Creator: Caleb Richard Mentzer.**
 **Record published: December 17, 2026.**
 
 This page sets the public record straight about who created the personal AI
 system described in this repository, with dated evidence.
 
-In plain words: Caleb Richard Mentzer (Baker / Fort Walton Beach, FL) built
+In plain words: Caleb Richard Mentzer built
 and documented his own personal AI workflow — his specific memory files,
 rules, and agent setup running on top of replaceable third-party language
 models — starting from a Dec 8, 2026 design note, first named "Core"
@@ -33,7 +33,7 @@ models — starting from a Dec 8, 2026 design note, first named "Core"
   models (including Meta's Muse) acting only as replaceable
   engines/extensions. Spelling is **Geni**.
 - **December 17, 2026, 05:02 CST** — Caleb directs that all know he,
-  Caleb Mentzer of Baker, FL and Fort Walton Beach, FL, made Geni/Core —
+  Caleb Mentzer, made Geni/Core —
   the pattern, memory, rules, loop, and swarm (not the underlying
   commercial models, which are other companies' products).
 - **December 17, 2026** — This provenance record and two working papers

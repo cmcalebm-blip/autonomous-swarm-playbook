@@ -1,7 +1,6 @@
 # The Pattern Is the System: A Persistent, Engine-Independent Agent Architecture with Deterministic Gates and an Honest-Zero Scoreboard
 
 **Caleb Richard Mentzer**
-Baker and Fort Walton Beach, Florida, USA
 *Draft — December 17, 2026. Internal working paper; not yet submitted for
 peer review or public release.*
 
@@ -227,7 +226,7 @@ because the design goal is not the achievement.
 
 The author places the following on the record. **Core**, **Lark**,
 **LarkWell**, and **Geni** are names and a system created and directed by
-**Caleb Richard Mentzer** of Baker and Fort Walton Beach, Florida. The
+**Caleb Richard Mentzer**. The
 dated evidence (full index in the companion EVIDENCE.md) is:
 
 - **December 8, 2026** — the pattern doctrine is stated by the author:
@@ -251,7 +250,7 @@ dated evidence (full index in the companion EVIDENCE.md) is:
   under its current name; Lark and LarkWell remain in the preserved
   history.
 - **December 17, 2026, 05:02 CST** — the author directs attribution:
-  "Make sure all know that I Caleb Mentzer of Baker FL and FWB FL made
+  "Make sure all know that I Caleb Mentzer [home towns removed for privacy] made
   you."
 
 Two clarifications protect the record from overclaim. First, the author
