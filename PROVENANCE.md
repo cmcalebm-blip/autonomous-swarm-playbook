@@ -66,4 +66,27 @@ trademark using the names Genie, Geni, Lark, or Larkwell.
 - Accepted consumer-used outcomes: **0**
 - Public ranking: **unranked** (no external benchmark ranking)
 
+## Additional authorship evidence (added December 17, 2026)
+
+Contemporaneous records retained privately by the author contain the
+following lines, verified against the originals on December 17, 2026:
+
+- **December 12, 2026** — a development context file states: "Caleb
+  Mentzer is building Core."
+- **December 14, 2026** — private launcher files state: "You are Lark,
+  the private product of Larkwell, drafting locally for Caleb."
+- **December 17, 2026** — a Rust project manifest declares:
+  `authors = ["Caleb Mentzer / Geni"]` (Geni is the system name;
+  Caleb Mentzer is the human creator).
+
+SHA-256 fingerprints of the original files (contents stay private;
+a fingerprint lets anyone later confirm a file matches this record
+without seeing inside it):
+
+- `1a3803752ba688ba0e3f44c04c2565396c6cacbf7c2798825024fcb57bacde5b` — Dec 12 context file
+- `8b4ba54099cbd72b774618e5f7f03de1071c3c889be0d8a6efb8a58f95144dd9` — Dec 14 launcher (Lark)
+- `e6d06f65045cf978de5ad3c7da80dde0470e3a667022a9f26d8ec13983e86c77` — Dec 14 launcher (Predator swarm)
+- `f670cff7c270142e0607f31f609f62e644b2495bebfb8486a5ac9f87108c8330` — Dec 17 system kernel file
+- `f009d3cd173cca77bba4588d876b798ce0eeb1a02418daafa70b3d4f79d46237` — Dec 17 Rust suite archive
+
 The record is the point: dated, public, and checkable.
