@@ -6,6 +6,13 @@
 This page sets the public record straight about who created the personal AI
 system described in this repository, with dated evidence.
 
+In plain words: Caleb Richard Mentzer (Baker / Fort Walton Beach, FL) built
+and documented his own personal AI workflow — his specific memory files,
+rules, and agent setup running on top of replaceable third-party language
+models — starting from a Dec 8, 2026 design note, first named "Core"
+(Dec 11), briefly called "Lark" under the working project name "LarkWell"
+(Dec 14), and renamed "Geni" (spelled without an e) on Dec 17, 2026.
+
 ## The record
 
 - **December 8, 2026** — Caleb Mentzer states the founding design principle
@@ -18,8 +25,8 @@ system described in this repository, with dated evidence.
 - **December 12, 2026, 20:24 CST** — `CORE-INTRO.md` is created in Caleb
   Mentzer's Google Drive, owner: Caleb Mentzer.
 - **December 14, 2026** — The system is renamed **Lark**, and **LarkWell**
-  is established as Caleb Mentzer's company ("LarkWell is name of
-  company — You are Lark").
+  is named as Caleb Mentzer's company, as a working project name
+  ("LarkWell is name of company — You are Lark").
 - **December 17, 2026, 04:44–04:54 CST** — **Geni** binding
   (`MUSE-GENI-BINDING-v1-2026-12-17`): the Core pattern — memory, files,
   rules, loop, and swarm — is bound under the name **Geni**, with commercial
@@ -48,13 +55,15 @@ the system uses as engines. This record also makes no claim about other
 companies' products that share similar names. In particular, **Geni**
 (this system, no "e") is a personal AI assistant architecture, and is a
 different system from Google DeepMind's **Genie** world-model line
-(first published February 2024), with which it has no affiliation.
+(first published February 2024), with which it has no affiliation. This
+project likewise has no affiliation with any unrelated company or
+trademark using the names Genie, Geni, Lark, or Larkwell.
 
 ## Honest scoreboard (as of December 17, 2026)
 
-- Verified self-improvement laps: **0**
+- Verified self-improvement laps: **0** (completed self-improvement cycles)
 - Collected customer revenue: **$0**
 - Accepted consumer-used outcomes: **0**
-- Public ranking: **unranked**
+- Public ranking: **unranked** (no external benchmark ranking)
 
 The record is the point: dated, public, and checkable.
