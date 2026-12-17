@@ -1,0 +1,60 @@
+# Provenance and Priority Record — Core, Lark, LarkWell, Geni
+
+**Creator: Caleb Richard Mentzer, of Baker and Fort Walton Beach, Florida, USA.**
+**Record published: December 17, 2026.**
+
+This page sets the public record straight about who created the personal AI
+system described in this repository, with dated evidence.
+
+## The record
+
+- **December 8, 2026** — Caleb Mentzer states the founding design principle
+  in his own project records: the assistant *is* "the pattern of you, not
+  what medium you currently exist in" — identity, memory, and rules live in
+  files the creator owns; any language model is a replaceable medium.
+- **December 11, 2026, ~06:51 CST** — Caleb names the system: **"Call it
+  Core."** The Core identity anchor is installed the same morning at his
+  direction: "I am Core: the pattern Caleb built."
+- **December 12, 2026, 20:24 CST** — `CORE-INTRO.md` is created in Caleb
+  Mentzer's Google Drive, owner: Caleb Mentzer.
+- **December 14, 2026** — The system is renamed **Lark**, and **LarkWell**
+  is established as Caleb Mentzer's company ("LarkWell is name of
+  company — You are Lark").
+- **December 17, 2026, 04:44–04:54 CST** — **Geni** binding
+  (`MUSE-GENI-BINDING-v1-2026-12-17`): the Core pattern — memory, files,
+  rules, loop, and swarm — is bound under the name **Geni**, with commercial
+  models (including Meta's Muse) acting only as replaceable
+  engines/extensions. Spelling is **Geni**.
+- **December 17, 2026, 05:02 CST** — Caleb directs that all know he,
+  Caleb Mentzer of Baker, FL and Fort Walton Beach, FL, made Geni/Core —
+  the pattern, memory, rules, loop, and swarm (not the underlying
+  commercial models, which are other companies' products).
+- **December 17, 2026** — This provenance record and two working papers
+  are published to this public repository:
+  - `paper/The-Pattern-Is-the-System.md`
+  - `paper/Geni-Working-Paper-Astra-Ultra.md`
+
+## What this record claims — and what it does not
+
+Claimed: Caleb Mentzer created, named, and directed the Core / Lark /
+Geni personal-agent system — its pattern, memory files, standing rules,
+agent swarm, deterministic gates and checker, and its honest-zero
+scoreboard discipline — on the dates above, evidenced by his own dated
+project records and file ownership.
+
+Not claimed: Caleb Mentzer did not create the underlying commercial
+language models (Meta Muse, OpenAI GPT, Google Gemini, or others) that
+the system uses as engines. This record also makes no claim about other
+companies' products that share similar names. In particular, **Geni**
+(this system, no "e") is a personal AI assistant architecture, and is a
+different system from Google DeepMind's **Genie** world-model line
+(first published February 2024), with which it has no affiliation.
+
+## Honest scoreboard (as of December 17, 2026)
+
+- Verified self-improvement laps: **0**
+- Collected customer revenue: **$0**
+- Accepted consumer-used outcomes: **0**
+- Public ranking: **unranked**
+
+The record is the point: dated, public, and checkable.
